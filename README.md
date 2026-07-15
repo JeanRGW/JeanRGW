@@ -1,7 +1,7 @@
 <h1 align="center">Jean Rafael Guilouski Wojcik</h1>
 
 <p align="center">
-  Estudante de Ciencia da Computacao na UNICENTRO<br>
+  Estudante de Ciência da Computação na UNICENTRO<br>
   Desenvolvimento de software, DevOps e infraestrutura
 </p>
 
@@ -12,34 +12,34 @@ Computer Science student building reliable software from application to deployme
 
 ## `$ cat sobre-mim.txt`
 
-Estou na fase final da graduacao em Ciencia da Computacao na UNICENTRO, em
-Guarapuava, Parana. Gosto de entender o ciclo completo de uma solucao: modelagem,
-desenvolvimento, testes, implantacao e operacao.
+Estou na fase final da graduação em Ciência da Computação na UNICENTRO, em
+Guarapuava, Paraná. Gosto de entender o ciclo completo de uma solução: modelagem,
+desenvolvimento, testes, implantação e operação.
 
 Meu principal trabalho atual e o **AgroLens**, uma plataforma offline-first para
-coleta, organizacao, anotacao e exportacao de imagens agricolas destinadas a
-projetos de visao computacional.
+coleta, organização, anotação e exportação de imagens agrícolas destinadas a
+projetos de visão computacional.
 
-Busco uma oportunidade de estagio em que eu possa contribuir com desenvolvimento,
-automacao e infraestrutura enquanto continuo evoluindo tecnicamente.
+Busco uma oportunidade de estágio em que eu possa contribuir com desenvolvimento,
+automação e infraestrutura enquanto continuo evoluindo tecnicamente.
 
 ## `$ ls ~/projetos-em-destaque`
 
-- [`agrolens-case-study`](https://github.com/JeanRGW/agrolens-case-study) - aplicativo de campo, painel web e pipeline de datasets agricolas.
-- [`kickstream`](https://github.com/JeanRGW/kickstream) - arquitetura de computacao em nuvem com AWS, Auto Scaling e DynamoDB.
-- [`zabbix-agent-install-script`](https://github.com/JeanRGW/zabbix-agent-install-script) - automacao de instalacao e configuracao do Zabbix Agent.
-- [`CBIR-Recuperacao-de-Imagens`](https://github.com/JeanRGW/CBIR-Recuperacao-de-Imagens) - recuperacao de imagens com HOG, similaridade de cosseno e IoU.
-- [`tfParalela`](https://github.com/JeanRGW/tfParalela) - Jogo da Vida distribuido em C com MPI.
-- [`Integrador_YT2`](https://github.com/JeanRGW/Integrador_YT2) - API TypeScript para armazenamento e processamento de videos, desenvolvida em equipe.
+- [`agrolens-case-study`](https://github.com/JeanRGW/agrolens-case-study) - aplicativo de campo, painel web e pipeline de datasets agrícolas.
+- [`kickstream`](https://github.com/JeanRGW/kickstream) - arquitetura de computação em nuvem com AWS, Auto Scaling e DynamoDB.
+- [`zabbix-agent-install-script`](https://github.com/JeanRGW/zabbix-agent-install-script) - automação de instalação e configuração do Zabbix Agent.
+- [`CBIR-Recuperacao-de-Imagens`](https://github.com/JeanRGW/CBIR-Recuperacao-de-Imagens) - recuperação de imagens com HOG, similaridade de cosseno e IoU.
+- [`tfParalela`](https://github.com/JeanRGW/tfParalela) - Jogo da Vida distribuído em C com MPI.
+- [`Integrador_YT2`](https://github.com/JeanRGW/Integrador_YT2) - API TypeScript para armazenamento e processamento de vídeos, desenvolvida em equipe.
 
 ## `$ cat stack.txt`
 
 ```text
 Linguagens     TypeScript, Python, Dart, C/C++, SQL
-Aplicacoes     Angular, Flutter, NestJS, FastAPI, Node.js
+Aplicações     Angular, Flutter, NestJS, FastAPI, Node.js
 Dados          PostgreSQL, SQLite, Firebase, armazenamento S3
 Infraestrutura Linux, Docker, Docker Compose, nginx, DNS, TLS
-Entrega        Git, GitHub Actions, CI/CD, testes e documentacao
+Entrega        Git, GitHub Actions, CI/CD, testes e documentação
 ```
 
 ## `$ ./contato --links`
